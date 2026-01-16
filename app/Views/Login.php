@@ -5,11 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Neo Gestão - Login</title>
-    <link rel="stylesheet" href="./assets/css/login.css">
+    <link rel="stylesheet" href="../assets/css/login.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
     <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
-    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="./assets/css/all.css">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/all.css">
 </head>
 <body>
     <!-- Background Animation -->
@@ -24,7 +24,7 @@
     <header class="header">
         <div class="container">
             <div class="logo">
-                <a href="index.php"><img src="./assets/images/financeiro.png" alt="logo"></a>
+                <a href="index.php"><img src="../assets/images/financeiro.png" alt="logo"></a>
                 <span>Neo Gestão</span>
             </div>
             <a href="index.php" class="btn-back">
@@ -52,7 +52,7 @@
         <div class="login-container centered">
             <!-- Login Form -->
             <div class="form-container sign-in centered-form">
-                <form action="../app/Controllers/LoginController.php" method="POST" autocomplete="on" class="login-form">
+                <form method="POST" autocomplete="on" class="login-form">
                     <div class="form-header">
                         <div class="form-icon">
                             <i class="fas fa-user-circle"></i>
@@ -107,7 +107,7 @@
         </div>
     </div>
 
-    <script src="./assets/js/login.js"></script>
+    <script src="../assets/js/login.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
 </body>
 </html>

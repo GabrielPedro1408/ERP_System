@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Neo Gestão - Gestão de Quadras</title>
-    <link rel="stylesheet" href="./assets/css/index.css">
+    <link rel="stylesheet" href="../assets/css/index.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
 </head>
@@ -14,7 +14,7 @@
     <header class="header">
         <div class="container">
             <div class="logo">
-                <a href="index.php"><img src="./assets/images/financeiro.png" alt="logo"></a>
+                <a href="index.php"><img src="../assets/images/financeiro.png" alt="logo"></a>
                 <span>Neo Gestão</span>
             </div>
             <nav class="nav">
@@ -117,7 +117,7 @@
                 </div>
                 <div class="about-image">
                     <div class="image-placeholder">
-                        <img src="./assets/images/gabaxx_vitaxx.jpeg" alt="">
+                        <img src="../assets/images/gabaxx_vitaxx.jpeg" alt="">
                     </div>
                 </div>
             </div>
@@ -212,7 +212,7 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-logo">
-                    <a href="index.php"><img src="./assets/images/financeiro.png" alt="logo"></a>
+                    <a href="index.php"><img src="../assets/images/financeiro.png" alt="logo"></a>
                     <span>Neo Gestão</span>
                 </div>
                 <p>&copy; 2025 Neo Gestão. Todos os direitos reservados.</p>
@@ -220,6 +220,6 @@
         </div>
     </footer>
 
-    <script src="./assets/js/index.js"></script>
+    <script src="../assets/js/index.js"></script>
 </body>
 </html>

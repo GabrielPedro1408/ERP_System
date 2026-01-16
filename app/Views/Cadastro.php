@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Neo Gestão - Cadastro</title>
-    <link rel="stylesheet" href="./assets/css/cadastro.css">
+    <link rel="stylesheet" href="../assets/css/cadastro.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
     <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
 </head>
@@ -21,7 +21,7 @@
     <header class="header">
         <div class="container">
             <div class="logo">
-                <a href="index.php"><img src="./assets/images/financeiro.png" alt="logo"></a>
+                <a href="index.php"><img src="../assets/images/financeiro.png" alt="logo"></a>
                 <span>Neo Gestão</span>
             </div>
             <nav class="nav">
@@ -72,7 +72,7 @@
 
             <!-- Form Container -->
             <div class="form-container">
-                <form action="../app/Controllers/CadastroController.php" method="POST" class="cadastro-form" id="cadastroForm">
+                <form action="../../app/Controllers/CadastroController.php" method="POST" class="cadastro-form" id="cadastroForm">
                     
                     <!-- Step 1: Informações da Empresa -->
                     <div class="step-content active" data-step="1">
@@ -329,6 +329,6 @@
         </div>
     </div>
 
-    <script src="assets/js/cadastro.js"></script>
+    <script src="../assets/js/cadastro.js"></script>
 </body>
 </html>

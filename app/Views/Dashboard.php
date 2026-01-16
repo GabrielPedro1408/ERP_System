@@ -1,7 +1,7 @@
 <?php
-include_once __DIR__  . '/../app/Helpers/BuscarIdEmpresa.php';
-include_once __DIR__ . '/../app/Controllers/DashboardController.php';
-include_once __DIR__ . '/../config/Database.php';
+include_once __DIR__  . '/../../app/Helpers/BuscarIdEmpresa.php';
+include_once __DIR__ . '/../../app/Controllers/DashboardController.php';
+include_once __DIR__ . '/../../config/Database.php';
 session_start();
 
 /* verifica se foi efetuado o login */
@@ -23,20 +23,20 @@ date_default_timezone_set('America/Sao_Paulo');
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/dashboard.css">
-    <link rel="stylesheet" href="./assets/components/header.css">
-    <link rel="stylesheet" href="./assets/components/sidebar.css">
-    <link rel="shortcut icon" href="./assets/images/financeiro.png" type="image/x-icon">
-    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="./assets/css/all.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+    <link rel="stylesheet" href="../components/header.css">
+    <link rel="stylesheet" href="../components/sidebar.css">
+    <link rel="shortcut icon" href="../assets/images/financeiro.png" type="image/x-icon">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/all.css">
     <title>Neo Gestão</title>
 </head>
 <body>
     <script> localStorage.setItem('activeItem', 'Dashboard');</script>
     <div class="full-content">
-        <?php require __DIR__ . '/assets/components/sidebar.php'; ?>
+        <?php require __DIR__ . '/../components/sidebar.php'; ?>
         <div id="main-content">
-            <header><?php require __DIR__ . '/assets/components/header.php'; ?> </header>
+            <header><?php require __DIR__ . '/../components/header.php'; ?> </header>
             <div class="container">
 
                 <div class="title">
@@ -65,7 +65,7 @@ date_default_timezone_set('America/Sao_Paulo');
                             <h4><label for="quadrasFuncionando"><?= $dados['buscarTotalQuadras']['total']; ?> </label></h4>
                         </div>
                         <div class="bottom-card">
-                            <a href="Quadras.php">
+                            <a href="Quadras/Quadras.php">
                                 <p>VER POR COMPLETO</p><i class="fa-solid fa-arrow-right"></i>
                             </a>
                         </div>
@@ -101,7 +101,7 @@ date_default_timezone_set('America/Sao_Paulo');
                         </div>
 
                         <div class="bottom-card">
-                            <a href="ListagemContas.php">
+                            <a href="ListagemContas/ListagemContas.php">
                                 <p>VER POR COMPLETO</p><i class="fa-solid fa-arrow-right"></i>
                             </a>
                         </div>
@@ -119,7 +119,7 @@ date_default_timezone_set('America/Sao_Paulo');
                         </div>
 
                         <div class="bottom-card">
-                            <a href="ListagemContas.php">
+                            <a href="ListagemContas/ListagemContas.php">
                                 <p>VER POR COMPLETO</p><i class="fa-solid fa-arrow-right"></i>
                             </a>
                         </div>
@@ -142,7 +142,7 @@ date_default_timezone_set('America/Sao_Paulo');
                         <i class="fa-solid fa-calendar fa-xl"></i>
                         <h2>NENHUM AGENDAMENTO ENCONTRADO HOJE</h2>
                         <div class="bottom-text-sem-agendamento">
-                            <a href="Agendamentos.php"><small>Cadastre um agendamento <i
+                            <a href="Agendamentos/Agendamentos.php"><small>Cadastre um agendamento <i
                                         class="fa-solid fa-arrow-right fa-2xs"></i></small></a>
                         </div>
                     </div>
@@ -179,7 +179,7 @@ date_default_timezone_set('America/Sao_Paulo');
 
                         </div>
                         <div class="bottom-horario">
-                            <a href="Agendamentos.php">
+                            <a href="Agendamentos/Agendamentos.php">
                                 <span>VER POR COMPLETO</span>
                                 <i class="fa-solid fa-arrow-right"></i>
                             </a>
@@ -190,9 +190,9 @@ date_default_timezone_set('America/Sao_Paulo');
                 ?>
             </div>
         </div>
-        <script src="assets/components/sidebar.js"></script>
+        <script src="../components/sidebar.js"></script>
         <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-        <script src="./assets/js/dashboard/GraficosDashboard.js"></script>
+        <script src="../assets/js/dashboard/GraficosDashboard.js"></script>
 
         <script>
             document.addEventListener('DOMContentLoaded', () => {
@@ -200,8 +200,6 @@ date_default_timezone_set('America/Sao_Paulo');
                 window.renderDashboardCharts(payload);
             });
         </script>
-        
-        <?php file_put_contents(__DIR__ . '/debug.log', print_r($dados, true), FILE_APPEND);?>
 
     </body>
 </html>

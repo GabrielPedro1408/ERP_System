@@ -130,6 +130,9 @@ require_once __DIR__ . '/../../config/Database.php';
 
             return $result->fetchAll(PDO::FETCH_ASSOC);
         }
+        public function create(){
+            
+        }
         
 }
 

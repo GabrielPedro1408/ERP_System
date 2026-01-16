@@ -41,7 +41,9 @@ class ListagemContasController{
 
         ];
     }
-    public function create ($id_empresa)
+    public function create (){
+        
+    }
 }
 
 ?>
