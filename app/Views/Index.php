@@ -14,7 +14,7 @@
     <header class="header">
         <div class="container">
             <div class="logo">
-                <a href="index.php"><img src="../assets/images/financeiro.png" alt="logo"></a>
+                <a href="/"><img src="../assets/images/financeiro.png" alt="logo"></a>
                 <span>Neo Gestão</span>
             </div>
             <nav class="nav">
@@ -22,7 +22,7 @@
                 <a href="#sobre" class="nav-link">Sobre</a>
                 <a href="#planos" class="nav-link">Planos</a>
             </nav>
-                <a href="Login.php" class="btn-login">Login</a>
+                <a href="Login" class="btn-login">Login</a>
         </div>
     </header>
 
@@ -36,7 +36,7 @@
                     Revolucione a gestão da sua quadra esportiva com nossa plataforma completa. 
                     Controle reservas, pagamentos e clientes de forma simples e eficiente.
                 </h4>
-                <a href="Cadastro.php" class="btn-primary">Começar Agora</a>
+                <a href="Cadastro" class="btn-primary">Começar Agora</a>
             </div>
             
             <!-- Carousel -->

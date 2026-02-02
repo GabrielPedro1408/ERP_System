@@ -2,7 +2,7 @@
     <div id="sidebar-content">
         <ul id="side-items">
             <li class="side-item" data-item="Dashboard">
-                <a href="Dashboard.php">
+                <a href="Dashboard">
                         <i class="fas fa-chart-line fa-xl"></i>
                         <span class="item-description">
                             Dashboard
@@ -21,12 +21,12 @@
                     </div>
                 </a>
                 <ul class="submenu-financeiro" style="display: none;">
-                    <li><a href="ListagemContas.php">Listagem de Contas</a></li>
-                    <li><a href="FluxoFinanceiro.php">Fluxo Financeiro</a></li>
+                    <li><a href="Contas">Contas</a></li>
+                    <li><a href="FluxoFinanceiro">Fluxo Financeiro</a></li>
                 </ul>
             </li>
             <li class="side-item" data-item="Funcionamento">
-                <a href="../PHP/Funcionamento.php">
+                <a href="Funcionamento">
                     <i class="fa-solid fa-wrench fa-xl"></i>
                     <span class="item-description">
                         Funcionamento
@@ -37,7 +37,7 @@
                 </a>
             </li>
             <li class="side-item" data-item="Quadras">
-                <a href="../PHP/Quadras.php">
+                <a href="Quadras">
                     <i class="fa-solid fa-futbol fa-xl"></i>
                     <span class="item-description">
                         Quadras
@@ -48,7 +48,7 @@
                 </a>
             </li>
             <li class="side-item" data-item="Agendamentos">
-                <a href="../PHP/Agendamentos.php"> 
+                <a href="Agendamentos"> 
                 <i class="fa-solid fa-calendar fa-xl"></i>
                 <span class="item-description"> 
                     Agendamentos 
@@ -59,7 +59,7 @@
                 </a>
             </li>
             <li class="side-item" data-item="Clientes">
-                <a href="../PHP/Clientes.php">
+                <a href="Clientes">
                     <i class="fa fa-user fa-xl"></i>
                     <span class="item-description">
                         Clientes
@@ -70,7 +70,7 @@
                 </a>
             </li>
             <li class="side-item" data-item="Logout">
-                <a href="../PHP/logout.php" style="text-decoration:none">
+                <a href="logout" style="text-decoration:none">
                     <i class="fa-solid fa-arrow-right-from-bracket fas-xxxl"></i>
                     <span class="item-description">
                     Logout

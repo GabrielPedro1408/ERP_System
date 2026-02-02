@@ -1,8 +1,8 @@
 <?php
-    include_once __DIR__  . '/../app/Helpers/BuscarIdEmpresa.php';
-    include_once __DIR__  . '/../app/Helpers/ImprimirDadosSeguro.php';
-    include_once __DIR__ . '/../app/Controllers/ListagemContasController.php';
-    include_once __DIR__ . '/../config/Database.php';
+    include_once __DIR__  . '/../../Helpers/BuscarIdEmpresa.php';
+    include_once __DIR__  . '/../../Helpers/ImprimirDadosSeguro.php';
+    include_once __DIR__ . '/../../Controllers/ListagemContasController.php';
+    include_once __DIR__ . '/../../../config/Database.php';
     session_start();
     // Verifica se foi efetuado o login
     if(!isset($_SESSION['username'])){
@@ -23,21 +23,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/listagemContas.css">
-    <link rel="stylesheet" href="./assets/components/mensagem.css">
-    <link rel="stylesheet" href="./assets/components/header.css">
-    <link rel="stylesheet" href="./assets/components/sidebar.css">
-    <link rel="shortcut icon" href="./assets/images/images/financeiro.png" type="image/x-icon">
-    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="./assets/css/all.css">
+    <link rel="stylesheet" href="/assets/css/listagemContas.css">
+    <link rel="stylesheet" href="/assets/css/mensagem.css">
+    <link rel="stylesheet" href="/assets/css/header.css">
+    <link rel="stylesheet" href="/assets/css/sidebar.css">
+    <link rel="shortcut icon" href="/assets/images/images/financeiro.png" type="image/x-icon">
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/css/all.css">
     <title>Neo Gestão - Listagem Contas</title>
 </head>
 <body>
     <script> localStorage.setItem('activeItem', 'Financeiro');</script>
     <div class="full-content">
-        <?php require './assets/components/sidebar.php';?> 
+        <?php require __DIR__ . '/../Partials/sidebar.php';?> 
         <div id="main-content">
-            <header><?php require './assets/components/header.php';?> </header> 
+            <header><?php require __DIR__ . '/../Partials/header.php';?> </header> 
             <?php
             if (isset($_SESSION['message'])):
                 $type = isset($_SESSION['message_type']) ? $_SESSION['message_type'] : 'info';
@@ -263,7 +263,7 @@
     <script src="modalFinanceiro/listagemContas/CRUD/updateContas.js"></script>
     <script src="modalFinanceiro/listagemContas/CRUD/deleteContas.js"></script>
     <script src="modalFinanceiro/listagemContas/CRUD/infoContas.js"></script>
-    <script src="../components/sidebar.js"></script>
+    <script src="/assets/js/sidebar.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
 </body>
 </html>

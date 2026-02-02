@@ -24,10 +24,10 @@
     <header class="header">
         <div class="container">
             <div class="logo">
-                <a href="index.php"><img src="../assets/images/financeiro.png" alt="logo"></a>
+                <a href="/"><img src="../assets/images/financeiro.png" alt="logo"></a>
                 <span>Neo Gestão</span>
             </div>
-            <a href="index.php" class="btn-back">
+            <a href="/" class="btn-back">
                 <i class="fas fa-arrow-left"></i>
                 Voltar ao Site
             </a>
@@ -52,7 +52,7 @@
         <div class="login-container centered">
             <!-- Login Form -->
             <div class="form-container sign-in centered-form">
-                <form method="POST" autocomplete="on" class="login-form">
+                <form action="Entrar" method="POST" autocomplete="on" class="login-form">
                     <div class="form-header">
                         <div class="form-icon">
                             <i class="fas fa-user-circle"></i>

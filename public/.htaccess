@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# NÃO redirecionar arquivos reais
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# NÃO redirecionar diretórios reais
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Todo o resto vai para o front controller
+RewriteRule ^ index.php [L]

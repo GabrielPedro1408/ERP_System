@@ -21,13 +21,13 @@
     <header class="header">
         <div class="container">
             <div class="logo">
-                <a href="index.php"><img src="../assets/images/financeiro.png" alt="logo"></a>
+                <a href="/"><img src="../assets/images/financeiro.png" alt="logo"></a>
                 <span>Neo Gestão</span>
             </div>
             <nav class="nav">
-                <a href="Index.php" class="nav-link">Início</a>
-                <a href="Login.php" class="nav-link">Entrar</a>
-                <a href="Cadastro.php" class="nav-link active">Cadastrar</a>
+                <a href="/" class="nav-link">Início</a>
+                <a href="Login" class="nav-link">Entrar</a>
+                <a href="Cadastro" class="nav-link active">Cadastrar</a>
             </nav>
         </div>
     </header>
@@ -72,7 +72,7 @@
 
             <!-- Form Container -->
             <div class="form-container">
-                <form action="../../app/Controllers/CadastroController.php" method="POST" class="cadastro-form" id="cadastroForm">
+                <form action="cadastro" method="POST" class="cadastro-form" id="cadastroForm">
                     
                     <!-- Step 1: Informações da Empresa -->
                     <div class="step-content active" data-step="1">

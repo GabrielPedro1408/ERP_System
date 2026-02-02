@@ -1,7 +1,6 @@
 <?php
-include_once __DIR__  . '/../../app/Helpers/BuscarIdEmpresa.php';
-include_once __DIR__ . '/../../app/Controllers/DashboardController.php';
-include_once __DIR__ . '/../../config/Database.php';
+include_once __DIR__  . '/../Helpers/BuscarIdEmpresa.php';
+include_once __DIR__ . '/../Controllers/DashboardController.php';
 session_start();
 
 /* verifica se foi efetuado o login */
@@ -23,20 +22,20 @@ date_default_timezone_set('America/Sao_Paulo');
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../assets/css/dashboard.css">
-    <link rel="stylesheet" href="../components/header.css">
-    <link rel="stylesheet" href="../components/sidebar.css">
-    <link rel="shortcut icon" href="../assets/images/financeiro.png" type="image/x-icon">
-    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="../assets/css/all.css">
+    <link rel="stylesheet" href="/assets/css/dashboard.css">
+    <link rel="stylesheet" href="/assets/css/header.css">
+    <link rel="stylesheet" href="/assets/css/sidebar.css">
+    <link rel="shortcut icon" href="/assets/images/financeiro.png" type="image/x-icon">
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/css/all.css">
     <title>Neo Gestão</title>
 </head>
 <body>
     <script> localStorage.setItem('activeItem', 'Dashboard');</script>
     <div class="full-content">
-        <?php require __DIR__ . '/../components/sidebar.php'; ?>
+        <?php require __DIR__ . '/Partials/sidebar.php'; ?>
         <div id="main-content">
-            <header><?php require __DIR__ . '/../components/header.php'; ?> </header>
+            <header><?php require __DIR__ . '/Partials/header.php'; ?> </header>
             <div class="container">
 
                 <div class="title">

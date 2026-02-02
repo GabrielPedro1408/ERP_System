@@ -7,7 +7,6 @@ class CadastroController{
     function __construct($pdo){
         $this->model = new CadastroModel($pdo);
     }
-
     public function create(){
         
     }
